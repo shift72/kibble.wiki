@@ -25,3 +25,4 @@ Any builtin function from Jet is also available in kibble templates. The [Jet Wi
  - [kibble.json reference](kibble.json-Reference)
  - [Jet Template Syntax](https://github.com/CloudyKit/jet/wiki/3.-Jet-template-syntax)
  - [Kibble provided globals](Templating)
+ - [shift72-template wiki](https://github.com/shift72/shift72-template/wiki): docs around using our template
