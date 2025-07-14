@@ -4,8 +4,8 @@ Kibble is a static site builder for the [SHIFT72 platform](https://www.shift72.c
 
 You'll probably want to use it in conjunction with a premade template, for example:
 
- - https://github.com/shift72/shift72-template: our standard site template that you can fork
- - https://github.com/shift72/core-template: the library providing the base template functionality used by shift72-template
+ - [shift72/shift72-template](https://github.com/shift72/shift72-template): our standard site template that you can fork
+ - [shift72/core-template](https://github.com/shift72/core-template): the library providing the base template functionality used by shift72-template
 
 You can use Kibble to run your a site template locally for development, then publish a new version of the template to your SHIFT72 site. Whenever your site content changes, our servers will rebuild your site using your latest published template.
 
