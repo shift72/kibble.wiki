@@ -1,5 +1,5 @@
 ## Kibble
-def: To chop or grind coarsely
+> def: To chop or grind coarsely
 
 ## Installation
 
@@ -8,6 +8,6 @@ def: To chop or grind coarsely
 * Check installed and running correctly ```kibble version```
 
 ## Usage
-All templates are rendered using [JET](https://github.com/CloudyKit/jet/).
+All templates are rendered using [JET v2](https://github.com/CloudyKit/jet/).
 
 Any builtin function from JET is also available in kibble templates. The [JET Wiki](https://github.com/CloudyKit/jet/wiki) provides some helpful examples and lists of usable functions.
