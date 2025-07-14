@@ -18,6 +18,9 @@ $ npm i s72-kibble
 ```
 
 ## Usage
-All templates are rendered using [JET v2](https://github.com/CloudyKit/jet/).
+All templates are rendered using [CloudyKit Jet v2](https://github.com/CloudyKit/jet/).
 
-Any builtin function from JET is also available in kibble templates. The [JET Wiki](https://github.com/CloudyKit/jet/wiki) provides some helpful examples and lists of usable functions.
+Any builtin function from Jet is also available in kibble templates. The [Jet Wiki](https://github.com/CloudyKit/jet/wiki) provides some helpful examples and lists of usable functions.
+
+ - [Jet Template Syntax](https://github.com/CloudyKit/jet/wiki/3.-Jet-template-syntax)
+ - [Kibble provided globals](Templating)
