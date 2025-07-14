@@ -1,11 +1,21 @@
 ## Kibble
-> def: To chop or grind coarsely
+
+Kibble is a static site builder for the [SHIFT72 platform](https://www.shift72.com/).
+
+You'll probably want to use it in conjunction with a premade template, for example:
+
+ - https://github.com/shift72/shift72-template: our standard site template that you can fork
+ - https://github.com/shift72/core-template: the library providing the base template functionality used by shift72-template
+
+You can use Kibble to run your a site template locally for development, then publish a new version of the template to your SHIFT72 site. Whenever your site content changes, our servers will rebuild your site using your latest published template.
 
 ## Installation
 
-* Requires go 1.14.0 (go mod)
-* Build and install ```go install```
-* Check installed and running correctly ```kibble version```
+Prebuilt binaries are available via npm. This will be a dependency in your template's package.json
+
+```sh
+$ npm i s72-kibble
+```
 
 ## Usage
 All templates are rendered using [JET v2](https://github.com/CloudyKit/jet/).
